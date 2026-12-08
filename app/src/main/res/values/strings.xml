@@ -1,0 +1,54 @@
+<resources>
+    <!-- Márkanév-->
+    <string name="app_name" translatable="false">Opel</string>
+    <string name="title_brand" translatable="false">OPEL</string>
+
+    <!-- Főképernyő -->
+    <string name="button_new_record">NEW</string>
+
+    <!-- Rögzítő képernyő: beviteli mezők -->
+    <string name="hint_service_date">Date (YYYY-MM-DD)</string>
+    <string name="hint_mileage">Mileage (km)</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_cost">Cost (Ft)</string>
+    <string name="button_save">Save</string>
+
+    <!-- Validációs hibaüzenetek -->
+    <string name="error_date_required">Enter a date!</string>
+    <string name="error_invalid_mileage">Enter a valid number!</string>
+    <string name="error_invalid_cost">Enter a valid cost!</string>
+    <string name="error_description_required">Enter a description of the repair!</string>
+
+    <!-- Mentés visszajelzés -->
+    <string name="toast_save_success">Successfully saved!</string>
+    <string name="toast_save_failed">Save failed!</string>
+
+    <!-- Törlés megerősítő ablak -->
+    <string name="dialog_delete_title">Delete entry</string>
+    <string name="dialog_delete_message">Are you sure you want to delete it?</string>
+    <string name="dialog_delete_confirm">Delete</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <!-- Listasor formátuma: 1=dátum, 2=kategória, 3=leírás, 4=km, 5=költség. -->
+    <string name="record_row" translatable="false">%1$s | %2$s\n%3$s\n%4$d km - %5$d Ft</string>
+
+    <!-- Kategóriák KULCSAI -->
+    <string-array name="service_category_keys" translatable="false">
+        <item>OIL</item>
+        <item>Brakes</item>
+        <item>Suspension</item>
+        <item>Wheels</item>
+        <item>Engine</item>
+        <item>Other</item>
+    </string-array>
+
+    <!-- Kategóriák FELIRATAI -->
+    <string-array name="service_category_labels">
+        <item>Oil</item>
+        <item>Brakes</item>
+        <item>Suspension</item>
+        <item>Wheels</item>
+        <item>Engine</item>
+        <item>Other</item>
+    </string-array>
+</resources>

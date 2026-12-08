@@ -1,0 +1,41 @@
+<resources>
+    <!-- Csak a fordítandó szövegek kellenek ide.
+         Ami translatable="false" (app_name, title_brand, record_row, service_category_keys),
+         az automatikusan a values/strings.xml-ből jön. -->
+
+    <!-- Főképernyő -->
+    <string name="button_new_record">ÚJ</string>
+
+    <!-- Rögzítő képernyő: beviteli mezők -->
+    <string name="hint_service_date">Dátum (ÉÉÉÉ-HH-NN)</string>
+    <string name="hint_mileage">Kilométeróra-állás (km)</string>
+    <string name="hint_description">Leírás</string>
+    <string name="hint_cost">Költség (Ft)</string>
+    <string name="button_save">Mentés</string>
+
+    <!-- Validációs hibaüzenetek -->
+    <string name="error_date_required">Adj meg egy dátumot!</string>
+    <string name="error_invalid_mileage">Adj meg egy érvényes számot!</string>
+    <string name="error_invalid_cost">Adj meg egy érvényes költséget!</string>
+    <string name="error_description_required">Add meg a javítás leírását!</string>
+
+    <!-- Mentés visszajelzés -->
+    <string name="toast_save_success">Sikeres mentés!</string>
+    <string name="toast_save_failed">Sikertelen mentés!</string>
+
+    <!-- Törlés megerősítő ablak -->
+    <string name="dialog_delete_title">Bejegyzés törlése</string>
+    <string name="dialog_delete_message">Biztosan törölni szeretnéd?</string>
+    <string name="dialog_delete_confirm">Törlés</string>
+    <string name="dialog_cancel">Mégse</string>
+
+    <!-- Kategóriák feliratai: a sorrend egyezzen a service_category_keys sorrendjével! -->
+    <string-array name="service_category_labels">
+        <item>Olaj</item>
+        <item>Fékek</item>
+        <item>Futómű</item>
+        <item>Kerekek</item>
+        <item>Motor</item>
+        <item>Egyéb</item>
+    </string-array>
+</resources>
